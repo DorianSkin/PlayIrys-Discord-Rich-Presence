@@ -77,8 +77,8 @@ function Get-GameState {
 
 function Ask-Link {
     Write-Host ''
-    Write-Host 'Colle le lien "Rich Presence" que le jeu Irys te donne,' -ForegroundColor Cyan
-    Write-Host 'Pour le trouver, rend toi sur https://playirys.com/account puis Sécurité, ensuite "Générer mon token Rich Presence",' -ForegroundColor Cyan
+    Write-Host 'Colle le lien "Rich Presence" que le jeu Irys te donne.' -ForegroundColor Cyan
+    Write-Host 'Pour le trouver : va sur https://playirys.com/account, onglet Sécurité, puis "Générer mon token Rich Presence".' -ForegroundColor Cyan
     Write-Host '(clic droit dans cette fenetre pour coller), puis appuie sur Entree.' -ForegroundColor Cyan
     while ($true) {
         $l = (Read-Host 'Ton lien').Trim().Trim('"').Trim("'")
@@ -89,9 +89,9 @@ function Ask-Link {
 
 function Ask-Flag {
     Write-Host ''
-    Write-Host "Colle le lien de l'image de ton drapeau (https://...)," -ForegroundColor Cyan
-    Write-Host 'Pour le trouver, clique sur ton territoire, puis le nom de ton pays, clique droit sur ton drapeau et"Copier l'adresse de l'image",' -ForegroundColor Cyan
-    Write-Host "sinon appuie simplement sur Entree si tu ne veux pas de drapeau." -ForegroundColor Cyan
+    Write-Host "Colle le lien de l'image de ton drapeau (https://...)." -ForegroundColor Cyan
+    Write-Host "Pour le trouver : clique sur ton territoire, puis sur le nom de ton pays, fais un clic droit sur ton drapeau et choisis 'Copier l'adresse de l'image'." -ForegroundColor Cyan
+    Write-Host "Sinon, appuie simplement sur Entree si tu ne veux pas de drapeau." -ForegroundColor Cyan
     while ($true) {
         $f = (Read-Host 'Lien de ton drapeau (facultatif)').Trim().Trim('"').Trim("'")
         if (-not $f) { return '' }
@@ -103,9 +103,9 @@ function Ask-Flag {
 Write-Host '=========================================='
 Write-Host '      Irys - Discord Rich Presence'
 Write-Host '=========================================='
-Write-Host 'Programme crée par Dorian et avec l IA Claude'
-Write-Host 'Le programme enregistre des données dans %APPDATA%\IrysPresence\ pour ne taper les liens une seule fois seulement.'
-Write-Host 'Ce fichier n ssssssenvoi rien vers l'extérieur autre que Discord'
+Write-Host 'Programme créé par Dorian avec l''IA Claude'
+Write-Host 'Le programme enregistre des données dans %APPDATA%\IrysPresence\ pour que tu ne tapes tes liens qu''une seule fois.'
+Write-Host 'Ce programme n''envoie rien vers l''extérieur, à part Discord (affichage) et playirys.com (lecture de tes données de jeu).'
 Write-Host '=========================================='
 Write-Host "Ouvre l'application Discord de bureau avant de continuer."
 
